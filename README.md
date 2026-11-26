@@ -4,6 +4,12 @@
 
 > **GitHub 开源仓库：[kiki2-30/open-source-homework](https://github.com/kiki2-30/open-source-homework)**
 
+### 作业提交材料
+
+- 提交说明文档（Markdown）：[`docs/submission/作业提交-README.md`](docs/submission/作业提交-README.md)
+- 提交说明文档（Word，可直接上传）：[`docs/submission/作业提交-README.docx`](docs/submission/作业提交-README.docx)
+- 重新生成 Word 版：`python scripts/build_submission_docx.py`
+
 ## 功能一览
 
 - **知识库管理**：创建、重命名、切换、删除知识库；各知识库文档、向量索引和聊天记录隔离，并提供文档块数、会话数、失败任务等统计。
